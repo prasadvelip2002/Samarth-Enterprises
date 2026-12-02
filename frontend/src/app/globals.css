@@ -1,0 +1,52 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --background: 36 45% 97%;
+    --foreground: 18 44% 12%;
+    --card: 36 40% 99%;
+    --card-foreground: 18 44% 12%;
+    --popover: 36 40% 99%;
+    --popover-foreground: 18 44% 12%;
+    --primary: 18 42% 14%;
+    --primary-foreground: 36 45% 97%;
+    --secondary: 34 36% 90%;
+    --secondary-foreground: 18 44% 15%;
+    --muted: 34 30% 92%;
+    --muted-foreground: 20 20% 42%;
+    --accent: 34 55% 51%;
+    --accent-foreground: 36 45% 98%;
+    --destructive: 0 72% 48%;
+    --destructive-foreground: 0 0% 98%;
+    --border: 32 25% 86%;
+    --input: 32 25% 84%;
+    --ring: 34 55% 51%;
+    --radius: 0.75rem;
+  }
+
+  * {
+    @apply border-border;
+  }
+
+  html {
+    scroll-behavior: smooth;
+  }
+
+  body {
+    @apply bg-cream-100 text-espresso-900 antialiased;
+  }
+}
+
+@layer utilities {
+  .coffee-card {
+    @apply bg-white border border-cream-400/70 rounded-2xl shadow-sm transition-all duration-300 hover:shadow-md hover:border-gold-400/60;
+  }
+  .btn-espresso {
+    @apply bg-espresso-800 text-cream-50 hover:bg-espresso-900 transition-colors font-medium rounded-xl px-5 py-2.5 inline-flex items-center justify-center gap-2 disabled:opacity-50;
+  }
+  .btn-gold {
+    @apply bg-gold-500 text-white hover:bg-gold-600 transition-colors font-medium rounded-xl px-5 py-2.5 inline-flex items-center justify-center gap-2 disabled:opacity-50;
+  }
+}

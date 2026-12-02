@@ -1,0 +1,38 @@
+# Dependencies & Build Outputs
+node_modules/
+.pnp
+.pnp.js
+.next/
+out/
+dist/
+build/
+
+# Environment Variables
+.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+
+# .NET Build Outputs
+bin/
+obj/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+.vs/
+TestResults/
+
+# Uploaded User Media
+backend/SamarthEnterprises.API/wwwroot/uploads/*
+!backend/SamarthEnterprises.API/wwwroot/uploads/.gitkeep
+
+# Logs & OS Files
+*.tsbuildinfo
+*.log
+npm-debug.log*
+yarn-debug.log*
+pnpm-debug.log*
+.DS_Store
+Thumbs.db

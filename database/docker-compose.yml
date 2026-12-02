@@ -1,0 +1,16 @@
+services:
+  postgres:
+    image: postgres:16-alpine
+    container_name: samarth_postgres
+    restart: unless-stopped
+    environment:
+      POSTGRES_DB: samarth_enterprises
+      POSTGRES_USER: postgres
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD:-postgres}
+    ports:
+      - "5432:5432"
+    volumes:
+      - samarth_pgdata:/var/lib/postgresql/data
+
+volumes:
+  samarth_pgdata:
